@@ -20,7 +20,12 @@
                         "id": "itemIronSword1"
                     }
                 ]
-            }
+            },
+	    "skills": [
+		{
+		    "id": "skillFireball1"
+		}
+	    ]
         }
     ]
 }
